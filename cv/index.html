@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>CV | Oliver Surbek</title>
+    <meta name="author" content="Oliver Surbek" />
+    <meta name="description" content="CV of Oliver Surbek." />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap" />
+    <link rel="stylesheet" href="/style.css" />
+  </head>
+  <body>
+    <!-- ===== MENU (same on every page; mark the current page with class="active") ===== -->
+    <nav class="navbar">
+      <div class="container">
+        <a class="brand" href="/">Oliver Surbek</a>
+        <ul>
+          <li><a href="/">About me</a></li>
+          <li><a href="/publications/">Research</a></li>
+          <li><a href="/cv/" class="active">CV</a></li>
+        </ul>
+      </div>
+    </nav>
+
+    <main class="container">
+      <!-- ===== CONTENT START ===== -->
+      <div class="cv-layout">
+        <!-- Left sidebar: one link per card below (href="#id" must match the card's id) -->
+        <nav class="toc">
+          <ul>
+            <li><a href="#general-information">General Information</a></li>
+            <li><a href="#education">Education</a></li>
+          </ul>
+        </nav>
+
+        <div class="cv-main">
+          <h1>
+            CV
+            <!-- Red PDF button: to update the PDF, replace assets/cv.pdf -->
+            <a class="pdf-button" href="/assets/cv.pdf" target="_blank" rel="noopener" title="Download CV (PDF)">
+              <svg viewBox="0 0 512 512" aria-hidden="true">
+                <path
+                  d="M0 64C0 28.7 28.7 0 64 0L224 0l0 128c0 17.7 14.3 32 32 32l128 0 0 144-208 0c-35.3 0-64 28.7-64 64l0 144-48 0c-35.3 0-64-28.7-64-64L0 64zm384 64l-128 0L256 0 384 128zM176 352l32 0c30.9 0 56 25.1 56 56s-25.1 56-56 56l-16 0 0 32c0 8.8-7.2 16-16 16s-16-7.2-16-16l0-48 0-80c0-8.8 7.2-16 16-16zm32 80c13.3 0 24-10.7 24-24s-10.7-24-24-24l-16 0 0 48 16 0zm96-80l32 0c26.5 0 48 21.5 48 48l0 64c0 26.5-21.5 48-48 48l-32 0c-8.8 0-16-7.2-16-16l0-128c0-8.8 7.2-16 16-16zm32 128c8.8 0 16-7.2 16-16l0-64c0-8.8-7.2-16-16-16l-16 0 0 96 16 0zm80-112c0-8.8 7.2-16 16-16l48 0c8.8 0 16 7.2 16 16s-7.2 16-16 16l-32 0 0 32 32 0c8.8 0 16 7.2 16 16s-7.2 16-16 16l-32 0 0 48c0 8.8-7.2 16-16 16s-16-7.2-16-16l0-64 0-64z"
+                />
+              </svg>
+            </a>
+          </h1>
+          <p class="description">You can download my CV by clicking on the red pdf button.</p>
+
+          <!-- ===== Card: a simple two-column table ===== -->
+          <section class="card" id="general-information">
+            <h3>General Information</h3>
+            <table>
+              <tr>
+                <td>Full Name</td>
+                <td>Oliver Frederic Surbek</td>
+              </tr>
+              <tr>
+                <td>Email</td>
+                <td>oliver.surbek@unil.ch</td>
+              </tr>
+              <tr>
+                <td>Languages</td>
+                <td>German, English, French</td>
+              </tr>
+            </table>
+          </section>
+
+          <!-- ===== Card: a list of entries. Copy one <div class="entry"> block per item. ===== -->
+          <section class="card" id="education">
+            <h3>Education</h3>
+
+            <div class="entry">
+              <div class="when"><span class="badge">ongoing</span></div>
+              <div>
+                <h6>PhD in Economics</h6>
+                <div class="institution">
+                  <svg viewBox="0 0 512 512" aria-hidden="true">
+                    <path
+                      d="M243.4 2.6l-224 96c-14 6-21.8 21-18.7 35.8S16.8 160 32 160l0 8c0 13.3 10.7 24 24 24l400 0c13.3 0 24-10.7 24-24l0-8c15.2 0 28.3-10.7 31.3-25.6s-4.8-29.9-18.7-35.8l-224-96c-8-3.4-17.2-3.4-25.2 0zM128 224l-64 0 0 196.3c-.6 .3-1.2 .7-1.8 1.1l-48 32c-11.7 7.8-17 22.4-12.9 35.9S17.9 512 32 512l448 0c14.1 0 26.5-9.2 30.6-22.7s-1.1-28.1-12.9-35.9l-48-32c-.6-.4-1.2-.7-1.8-1.1L448 224l-64 0 0 192-40 0 0-192-64 0 0 192-48 0 0-192-64 0 0 192-40 0 0-192zM256 64a32 32 0 1 1 0 64 32 32 0 1 1 0-64z"
+                    />
+                  </svg>
+                  University of Lausanne, Lausanne, Switzerland
+                </div>
+                <ul>
+                  <li>Advisors: Prof. Kenza Benhima, Prof. Simon Scheidegger</li>
+                  <li>
+                    Interests
+                    <ul>
+                      <li>Computational Economics</li>
+                      <li>Climate-Macroeconomics</li>
+                      <li>Macro-Finance</li>
+                    </ul>
+                  </li>
+                </ul>
+              </div>
+            </div>
+          </section>
+        </div>
+      </div>
+      <!-- ===== CONTENT END ===== -->
+    </main>
+
+    <footer>© Copyright 2026 Oliver Surbek. Hosted by <a href="https://pages.github.com/" target="_blank" rel="noopener">GitHub Pages</a>.</footer>
+  </body>
+</html>

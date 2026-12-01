@@ -1,0 +1,393 @@
+/* =====================================================================
+   style.css — the only stylesheet of the site.
+   Colors and sizes are copied from the old al-folio theme so the site
+   looks the same. To change the accent color, edit --accent below.
+   ===================================================================== */
+
+:root {
+  --accent: #b71c1c; /* dark red: links, active menu item, badges */
+  --text: #000;
+  --text-light: #828282;
+  --divider: rgba(0, 0, 0, 0.1);
+  --footer-bg: #1c1c1d;
+  --footer-text: #e8e8e8;
+  --max-width: 930px;
+}
+
+/* ---------- Base ---------- */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding-top: 56px; /* room for the fixed menu bar */
+  padding-bottom: 70px; /* room for the fixed footer */
+  font-family: "Roboto", sans-serif;
+  font-weight: 300;
+  font-size: 1rem;
+  line-height: 1.5;
+  color: var(--text);
+  background: #fff;
+}
+
+h1,
+h2,
+h3,
+h6 {
+  font-weight: 300;
+  line-height: 1.2;
+  margin: 0 0 0.5rem;
+}
+h1 {
+  font-size: 2.5rem;
+}
+h2 {
+  font-size: 2rem;
+}
+h3 {
+  font-size: 1.75rem;
+}
+
+p {
+  margin: 0 0 1rem;
+}
+
+a {
+  color: var(--accent);
+  text-decoration: none;
+}
+a:hover {
+  text-decoration: underline;
+}
+
+b,
+strong {
+  font-weight: bolder;
+}
+
+/* Centered column used by menu, content and footer */
+.container {
+  max-width: var(--max-width);
+  margin: 0 auto;
+  padding: 0 15px;
+}
+
+main.container {
+  margin-top: 3rem;
+}
+
+/* Page title (e.g. "Research") */
+main > h1 {
+  margin-bottom: 2rem;
+}
+/* Name on the home page sits a bit closer to the text */
+main > h1.name {
+  margin-bottom: 1rem;
+}
+
+/* ---------- Top menu bar ---------- */
+.navbar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 10;
+  background: #fff;
+  opacity: 0.95;
+  border-bottom: 1px solid var(--divider);
+}
+.navbar .container {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  min-height: 56px;
+  padding-top: 0.5rem;
+  padding-bottom: 0.5rem;
+}
+.navbar .brand {
+  font-size: 1.25rem;
+  color: var(--text);
+}
+.navbar ul {
+  display: flex;
+  flex-wrap: wrap;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.navbar ul a {
+  display: block;
+  padding: 0.5rem;
+  color: var(--text);
+}
+.navbar ul a:hover {
+  color: var(--accent);
+  text-decoration: none;
+}
+.navbar ul a.active {
+  color: var(--accent);
+  font-weight: 400;
+}
+
+/* ---------- Footer ---------- */
+footer {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  background: var(--footer-bg);
+  color: var(--footer-text);
+  font-size: 0.75rem;
+  text-align: center;
+  padding: 9px 0 8px;
+}
+footer a {
+  color: #fff;
+}
+footer a:hover {
+  color: var(--accent);
+  text-decoration: none;
+}
+
+/* ---------- About page ---------- */
+.profile {
+  float: right;
+  width: 30%;
+  margin-left: 1rem;
+  margin-bottom: 1rem;
+}
+.profile img {
+  display: block;
+  width: 100%;
+  border-radius: 0.25rem;
+  box-shadow:
+    0 2px 5px 0 rgba(0, 0, 0, 0.16),
+    0 2px 10px 0 rgba(0, 0, 0, 0.12);
+}
+.profile .address {
+  margin: 1.1rem 0 0;
+}
+.profile .address p {
+  margin: 0;
+}
+.profile .icons {
+  margin-top: 10px;
+}
+.profile .icons a {
+  margin: 0 0.2rem;
+}
+.icons svg {
+  width: 1.5rem;
+  height: 1.5rem;
+  fill: var(--text);
+}
+.icons a:hover svg {
+  fill: var(--accent);
+}
+
+.news-title {
+  margin-top: 2rem;
+}
+.news {
+  margin-top: 0;
+  padding-left: 20px;
+}
+.news li {
+  margin-bottom: 5px;
+}
+
+/* Clears the floated profile picture */
+.clearfix::after {
+  content: "";
+  display: table;
+  clear: both;
+}
+
+/* ---------- Research page ---------- */
+/* Extra space above "Working Papers" when "Publications" is shown above it */
+.section ~ .section {
+  margin-top: 3rem;
+}
+.year {
+  color: var(--divider);
+  border-top: 1px solid var(--divider);
+  padding-top: 1rem;
+  margin-top: 2rem;
+  margin-bottom: 1rem;
+  text-align: right;
+}
+.paper {
+  margin: 0 0 1rem 155px; /* indented like before */
+  max-width: 66.67%;
+}
+.paper .title {
+  font-weight: 400;
+}
+/* Clickable title: black, red + underline on hover */
+.paper .title a {
+  color: var(--text);
+}
+.paper .title a:hover {
+  color: var(--accent);
+}
+.paper .venue {
+  font-style: italic;
+}
+.paper .links {
+  margin-top: 0.4rem;
+}
+.paper .links a {
+  display: inline-block;
+  margin: 0.375rem 0.375rem 0.375rem 0;
+  padding: 0.25rem 1rem;
+  font-size: 0.64rem;
+  font-weight: 400;
+  text-transform: uppercase;
+  color: var(--text);
+  border: 1px solid var(--text);
+  border-radius: 0.125rem;
+}
+.paper .links a:hover {
+  color: var(--accent);
+  border-color: var(--accent);
+  text-decoration: none;
+}
+
+/* ---------- CV page ---------- */
+.cv-layout {
+  display: flex;
+  gap: 8px;
+}
+.toc {
+  flex: 0 0 25%;
+}
+.toc ul {
+  position: sticky;
+  top: 5rem;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.toc a {
+  display: block;
+  padding: 4px 20px;
+  font-size: 0.75rem;
+  font-weight: 500;
+  color: var(--text);
+}
+.toc a:hover {
+  color: var(--accent);
+  text-decoration: none;
+  border-left: 1px solid var(--accent);
+  padding-left: 19px;
+}
+.cv-main {
+  flex: 1;
+  min-width: 0;
+}
+.pdf-button {
+  float: right;
+}
+.pdf-button svg {
+  width: 2.5rem;
+  height: 2.5rem;
+  fill: var(--accent);
+}
+.description {
+  font-size: 0.875rem;
+  margin-bottom: 2rem;
+}
+.card {
+  margin-top: 1rem;
+  padding: 1rem;
+  border: 1px solid var(--divider);
+  border-radius: 0.25rem;
+  box-shadow:
+    0 2px 5px 0 rgba(0, 0, 0, 0.16),
+    0 2px 10px 0 rgba(0, 0, 0, 0.12);
+  scroll-margin-top: 66px; /* so the menu bar doesn't cover the heading */
+}
+.card table {
+  border-collapse: collapse;
+  margin-bottom: 1rem;
+}
+.card table td {
+  padding: 0.25rem 0.5rem 0.25rem 0.25rem;
+}
+.card table td:first-child {
+  font-weight: 700;
+}
+.entry {
+  display: flex;
+  gap: 53px;
+  padding: 0.75rem 1.25rem;
+}
+.entry .when {
+  flex: 0 0 75px;
+  text-align: center;
+}
+.badge {
+  display: inline-block;
+  min-width: 75px;
+  padding: 0.25em 0.4em;
+  font-size: 75%;
+  font-weight: 700;
+  text-transform: uppercase;
+  color: #fff;
+  background: var(--accent);
+  border-radius: 0.125rem;
+  box-shadow:
+    0 2px 5px 0 rgba(0, 0, 0, 0.16),
+    0 2px 10px 0 rgba(0, 0, 0, 0.12);
+}
+.entry h6 {
+  font-size: 1rem;
+  font-weight: 700;
+}
+.entry .institution svg {
+  width: 0.95rem;
+  height: 0.95rem;
+  margin-right: 0.3rem;
+  fill: var(--accent);
+  vertical-align: -1px;
+}
+.entry ul {
+  list-style: circle;
+  padding-left: 1rem;
+  margin-bottom: 0;
+}
+.entry ul ul {
+  list-style: square;
+  padding-left: 2.5rem;
+}
+
+/* ---------- Phones (narrow screens) ---------- */
+@media (max-width: 575px) {
+  .profile {
+    float: none;
+    width: 100%;
+    margin-left: 0;
+  }
+  .paper {
+    margin-left: 0;
+    max-width: none;
+    padding: 0;
+  }
+  .cv-layout {
+    display: block;
+  }
+  .toc {
+    display: none;
+  }
+  .entry {
+    flex-direction: column;
+    gap: 0.5rem;
+    padding: 0.75rem 0;
+  }
+  .entry .when {
+    flex: none;
+    text-align: left;
+  }
+}
